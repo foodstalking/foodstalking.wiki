@@ -1,5 +1,3 @@
-**Cucumber paneer delight**
-
 **Ingredients**
 
 1medium Cucumber
