@@ -18,7 +18,6 @@ For frying Oil
 
 1 cup Rajgiri atta
 
-![Cucumber Paneer Delight](https://fs-diskus-content-images-prod.s3.amazonaws.com/329edbd2b9bcf65b6f2a2c7f06a832711475953325.jpg)
 
 **How To Make**
 
